@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divya Sri Doredla | AI Engineer & Full-Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of Divya Sri Doredla. AI Engineer & Full-Stack Developer building intelligent software and practical AI products.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- Canvas for 3D Background scene -->
+  <canvas id="three-canvas"></canvas>
+
+  <!-- Sticky/Floating Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- Minimal Floating Navigation -->
+  <nav class="floating-nav">
+    <div class="nav-logo">
+      <a href="#home" class="magnetic-target">DSD<span>.AI</span></a>
+    </div>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link-item magnetic-target">ABOUT</a></li>
+      <li><a href="#experience" class="nav-link-item magnetic-target">EXPERIENCE</a></li>
+      <li><a href="#projects" class="nav-link-item magnetic-target">PROJECTS</a></li>
+      <li><a href="#skills" class="nav-link-item magnetic-target">SKILLS</a></li>
+      <li><a href="#achievements" class="nav-link-item magnetic-target">ACHIEVEMENTS</a></li>
+      <li><a href="#contact" class="nav-link-item magnetic-target">CONTACT</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <!-- Direct text/data uri, or self resume path. -->
+      <a href="./Internship_Resume (1).pdf" target="_blank" download
+        class="btn btn-nav btn-resume magnetic-target">RESUME</a>
+      <!-- Hamburger Menu for Mobile -->
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Fullscreen Mobile Navigation Menu -->
+  <div class="mobile-nav-overlay">
+    <ul class="mobile-nav-links">
+      <li><a href="#home" class="mobile-nav-item">HOME</a></li>
+      <li><a href="#about" class="mobile-nav-item">ABOUT</a></li>
+      <li><a href="#experience" class="mobile-nav-item">EXPERIENCE</a></li>
+      <li><a href="#projects" class="mobile-nav-item">PROJECTS</a></li>
+      <li><a href="#skills" class="mobile-nav-item">SKILLS</a></li>
+      <li><a href="#achievements" class="mobile-nav-item">ACHIEVEMENTS</a></li>
+      <li><a href="#contact" class="mobile-nav-item">CONTACT</a></li>
+      <li><a href="./Internship_Resume (1).pdf" target="_blank" download class="btn btn-mobile-resume">DOWNLOAD
+          RESUME</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-container">
+
+        <div class="hero-content">
+          <div class="badge hero-badge">
+            <span class="pulse-dot"></span> AVAILABLE FOR NEW OPPORTUNITIES
+          </div>
+
+          <h1 class="hero-heading">
+            <span class="reveal-line">HI, I'M</span>
+            <span class="reveal-line text-gradient">DIVYA SRI DOREDLA</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            AI ENGINEER <span class="bullet">•</span> FULL-STACK DEVELOPER
+          </p>
+
+          <p class="hero-description">
+            Building intelligent systems, AI-powered applications, and real-world software experiences.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary magnetic-target">VIEW MY WORK</a>
+            <a href="./Internship_Resume (1).pdf" target="_blank" download
+              class="btn btn-secondary btn-outline magnetic-target">DOWNLOAD RESUME</a>
+            <a href="#contact" class="btn btn-icon-only magnetic-target" aria-label="GitHub">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                </path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/divya-sri-doredla24/" target="_blank"
+              class="btn btn-icon-only magnetic-target" aria-label="LinkedIn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Visual Card -->
+        <div class="hero-visual">
+          <div class="hero-avatar-card glass-container magnetic-target">
+            <div class="hero-avatar-wrapper">
+              <img src="pic1.png" alt="Divya Sri Doredla AI Avatar" class="hero-avatar-img"
+                onerror="this.onerror=null; this.style.display='none';">
+              <div class="hero-avatar-glow"></div>
+            </div>
+            <div class="hero-avatar-badge">
+              <span class="pulse-dot"></span>
+              <span>AI ENGINEER & DEVELOPER</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Mouse scroll indicator -->
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>SCROLL DOWN</span>
+      </div>
+    </section>
+
+    <!-- Marquee / Technology Strip -->
+    <section id="marquee" class="marquee-section">
+      <div class="marquee-wrapper">
+        <div class="marquee-row track-left">
+          <div class="marquee-item"><span>AI / ML</span></div>
+          <div class="marquee-item"><span class="hollow-text">COMPUTER VISION</span></div>
+          <div class="marquee-item"><span>GENERATIVE AI</span></div>
+          <div class="marquee-item"><span class="hollow-text">RAG</span></div>
+          <div class="marquee-item"><span>PYTHON</span></div>
+          <div class="marquee-item"><span class="hollow-text">JAVA</span></div>
+          <div class="marquee-item"><span>REACT</span></div>
+          <div class="marquee-item"><span class="hollow-text">FASTAPI</span></div>
+          <!-- Repeat for smooth infinite scroll -->
+          <div class="marquee-item"><span>AI / ML</span></div>
+          <div class="marquee-item"><span class="hollow-text">COMPUTER VISION</span></div>
+          <div class="marquee-item"><span>GENERATIVE AI</span></div>
+          <div class="marquee-item"><span class="hollow-text">RAG</span></div>
+          <div class="marquee-item"><span>PYTHON</span></div>
+          <div class="marquee-item"><span class="hollow-text">JAVA</span></div>
+          <div class="marquee-item"><span>REACT</span></div>
+          <div class="marquee-item"><span class="hollow-text">FASTAPI</span></div>
+        </div>
+      </div>
+      <div class="marquee-wrapper wrapper-bottom">
+        <div class="marquee-row track-right">
+          <div class="marquee-item"><span class="hollow-text">NODE.JS</span></div>
+          <div class="marquee-item"><span>PYTORCH</span></div>
+          <div class="marquee-item"><span class="hollow-text">LANGCHAIN</span></div>
+          <div class="marquee-item"><span>FAISS</span></div>
+          <div class="marquee-item"><span class="hollow-text">AWS</span></div>
+          <div class="marquee-item"><span>DOCKER</span></div>
+          <div class="marquee-item"><span class="hollow-text">GITHUB ACTIONS</span></div>
+          <div class="marquee-item"><span>DEVOPS</span></div>
+          <!-- Repeat -->
+          <div class="marquee-item"><span class="hollow-text">NODE.JS</span></div>
+          <div class="marquee-item"><span>PYTORCH</span></div>
+          <div class="marquee-item"><span class="hollow-text">LANGCHAIN</span></div>
+          <div class="marquee-item"><span>FAISS</span></div>
+          <div class="marquee-item"><span class="hollow-text">AWS</span></div>
+          <div class="marquee-item"><span>DOCKER</span></div>
+          <div class="marquee-item"><span class="hollow-text">GITHUB ACTIONS</span></div>
+          <div class="marquee-item"><span>DEVOPS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container unified-about">
+        <div class="section-badge">01 // IDENTITY</div>
+        <h2 class="section-title text-gradient">ABOUT ME</h2>
+        <div class="about-grid">
+          <div class="about-text-wrapper">
+            <p class="about-text-paragraph char-reveal">
+              I am a Computer Science (AI) undergraduate with strong foundations in Data Structures & Algorithms,
+              Object-Oriented Programming, Java, Python, SQL, and Software Engineering.
+            </p>
+            <p class="about-text-paragraph char-reveal">
+              I build AI/ML pipelines, computer vision systems, RAG applications, REST APIs, backend systems, and
+              full-stack applications.
+            </p>
+            <p class="about-text-paragraph char-reveal">
+              I enjoy solving real-world problems using intelligent software and focus on writing reliable, testable,
+              scalable code.
+            </p>
+          </div>
+          <div class="about-visual">
+            <!-- Profile avatar card with glass effect -->
+            <div class="glass-container about-profile-card">
+              <div class="profile-img-container">
+                <img src="divya pic2.jpg" alt="Divya Sri Doredla" class="profile-img"
+                  onerror="this.onerror=null; this.src='./img/avatar-3d.png';">
+              </div>
+            </div>
+
+            <!-- Glass card showing metrics -->
+            <div class="glass-container about-stats-card">
+              <div class="stats-card-header">
+                <h3>CORE CAPABILITIES</h3>
+                <span class="pulsing-radar"></span>
+              </div>
+              <div class="stats-metric-list">
+                <div class="metric-item">
+                  <span class="metric-title">AI & Comput Vision</span>
+                  <div class="metric-bar">
+                    <div class="bar-fill" style="width: 90%;"></div>
+                  </div>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-title">Full-Stack Development</span>
+                  <div class="metric-bar">
+                    <div class="bar-fill" style="width: 85%;"></div>
+                  </div>
+                </div>
+                <div class="metric-item">
+                  <span class="metric-title">Software Engineering</span>
+                  <div class="metric-bar">
+                    <div class="bar-fill" style="width: 88%;"></div>
+                  </div>
+                </div>
+              </div>
+              <p class="stats-footer">Aspiring AI Engineer with practical experience building and deploying end-to-end
+                intelligent systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+      <div class="container">
+        <div class="section-badge">02 // FIELD WORK</div>
+        <h2 class="section-title text-gradient">EXPERIENCE</h2>
+
+        <div class="timeline-container">
+
+          <!-- 01. Data Valley -->
+          <div class="timeline-item is-prominent">
+            <div class="timeline-line"></div>
+            <div class="timeline-meta">
+              <span class="timeline-company">DATA VALLEY</span>
+              <span class="timeline-role">AI Automation & Agent Engineering Intern</span>
+              <span class="timeline-date">Apr 2026 – June 2026</span>
+            </div>
+
+            <div class="timeline-content glass-container">
+              <h3 class="experience-project-title">Autonomous AI Agents & Intelligent Workflow Automation</h3>
+
+              <!-- Metrics Showcase -->
+              <div class="experience-metrics-grid">
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">Multi-Agent</span>
+                  <span class="exp-metric-lbl">Architecture</span>
+                </div>
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">LLMs</span>
+                  <span class="exp-metric-lbl">API Integration</span>
+                </div>
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">Self-Correct</span>
+                  <span class="exp-metric-lbl">Task Loops</span>
+                </div>
+              </div>
+
+              <ul class="experience-bullets">
+                <li>Designed and deployed <strong>autonomous AI agents</strong> and intelligent workflow automation
+                  systems.</li>
+                <li>Engineered <strong>multi-agent systems</strong> capable of executing complex, multi-turn reasoning
+                  workflows.</li>
+                <li>Integrated <strong>LLMs with external APIs</strong> and data tools to build resilient,
+                  self-correcting task automation loops.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 02. Infosys Springboard -->
+          <div class="timeline-item">
+            <div class="timeline-line"></div>
+            <div class="timeline-meta">
+              <span class="timeline-company">INFOSYS SPRINGBOARD</span>
+              <span class="timeline-role">AI Engineering Intern</span>
+              <span class="timeline-date">Nov 2025 – Jan 2026</span>
+            </div>
+
+            <div class="timeline-content glass-container">
+              <h3 class="experience-project-title">AI-Based Intelligent Video Surveillance Platform for Activity
+                Recognition</h3>
+
+              <!-- Metrics Showcase -->
+              <div class="experience-metrics-grid">
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">90%</span>
+                  <span class="exp-metric-lbl">Detection Accuracy</span>
+                </div>
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">2.5k+</span>
+                  <span class="exp-metric-lbl">Object Detections</span>
+                </div>
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">YOLO11</span>
+                  <span class="exp-metric-lbl">Custom Pipeline</span>
+                </div>
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">CI/CD</span>
+                  <span class="exp-metric-lbl">Model Testing</span>
+                </div>
+              </div>
+
+              <ul class="experience-bullets">
+                <li>Developed custom computer vision pipelines using <strong>YOLO11</strong> for activity recognition.
+                </li>
+                <li>Implemented <strong>zone-based multi-object tracking</strong> to maintain identities across
+                  consecutive frames.</li>
+                <li>Achieved <strong>90% detection accuracy</strong> on custom validation datasets.</li>
+                <li>Processed and indexed over <strong>2,500 unique object detections</strong>.</li>
+                <li>Built a modular Python architecture supporting image, video, and live webcam inference feeding into
+                  automated reporting modules.</li>
+                <li>Implemented <strong>GitHub Actions CI</strong> for inference and model validation, identifying
+                  regressions automatically.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 03. AICTE – EY -->
+          <div class="timeline-item">
+            <div class="timeline-line"></div>
+            <div class="timeline-meta">
+              <span class="timeline-company">AICTE – EY</span>
+              <span class="timeline-role">Full-Stack Developer Intern</span>
+              <span class="timeline-date">Feb 2025 – Apr 2025</span>
+            </div>
+
+            <div class="timeline-content glass-container">
+              <h3 class="experience-project-title">MERN Stack Recipe Application</h3>
+
+              <!-- Metrics Showcase -->
+              <div class="experience-metrics-grid">
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">MERN</span>
+                  <span class="exp-metric-lbl">Full Stack</span>
+                </div>
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">3-Member</span>
+                  <span class="exp-metric-lbl">Dev Team</span>
+                </div>
+                <div class="exp-metric-card">
+                  <span class="exp-metric-val">Interactive</span>
+                  <span class="exp-metric-lbl">Recipe App</span>
+                </div>
+              </div>
+
+              <ul class="experience-bullets">
+                <li>Collaborated within a 3-member team to build a feature-rich recipe application using the
+                  <strong>MERN Stack</strong> (MongoDB, Express.js, React, Node.js).
+                </li>
+                <li>Delivered a seamless, responsive, and highly interactive user experience with optimized API
+                  endpoints and modern UI design.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Build Services Section -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-badge">03 // EXPERTISE</div>
+        <h2 class="section-title text-gradient">WHAT I BUILD</h2>
+
+        <div class="services-list">
+          <div class="service-item">
+            <span class="service-num">01</span>
+            <div class="service-content">
+              <h3>AI SYSTEMS</h3>
+              <p>Machine learning and intelligent systems designed around real-world problems. Building custom
+                pipelines, data engines, and predictive analytics.</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <span class="service-num">02</span>
+            <div class="service-content">
+              <h3>COMPUTER VISION</h3>
+              <p>Object detection, tracking, surveillance, traffic monitoring, and visual analytics using YOLO
+                framework, OpenCV, and Roboflow.</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <span class="service-num">03</span>
+            <div class="service-content">
+              <h3>GENERATIVE AI</h3>
+              <p>RAG systems, LLM applications (Gemini/GPT), document intelligence, semantic searching, vector
+                databases, and interactive AI assistants.</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <span class="service-num">04</span>
+            <div class="service-content">
+              <h3>FULL-STACK APPLICATIONS</h3>
+              <p>Modern frontend interfaces (React, HTML/CSS), backend REST APIs (FastAPI, Express.js), robust
+                databases, and scalable user-facing web services.</p>
+            </div>
+          </div>
+          <div class="service-item">
+            <span class="service-num">05</span>
+            <div class="service-content">
+              <h3>DATA & AUTOMATION</h3>
+              <p>Analytics dashboards (Streamlit, Tableau), data preprocessors (Pandas, NumPy), testing automation, and
+                CI/CD validation workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="section-badge">04 // PRODUCTION SYSTEMS</div>
+        <div class="projects-header-flex">
+          <h2 class="section-title text-gradient">FEATURED PROJECTS</h2>
+          <span class="projects-sub-instruction">SCROLL TO UNSTACK CARDS</span>
+        </div>
+
+        <div class="projects-stack-container">
+
+          <!-- Project Card 01 -->
+          <div class="project-stack-card glass-container" id="p1">
+            <div class="project-card-layout">
+              <div class="project-info">
+                <span class="project-index">01</span>
+                <span class="project-cat">RAG / GENERATIVE AI</span>
+                <h3 class="project-name">STUDYMATE AI</h3>
+                <span class="project-subname">RAG-Based Academic Assistant</span>
+                <p class="project-desc">
+                  A Retrieval-Augmented Generation academic assistant that allows users to upload multiple PDF documents
+                  and ask context-aware questions.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">LangChain</span>
+                  <span class="tag">Google Gemini</span>
+                  <span class="tag">FAISS</span>
+                  <span class="tag">Streamlit</span>
+                </div>
+                <div class="project-ctas">
+                  <a href="https://github.com/divyadoredla/StudyMate-AI-RAG-Model" target="_blank"
+                    class="btn btn-small btn-outline magnetic-target">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                      </path>
+                    </svg> GITHUB
+                  </a>
+                  <a href="https://studymate-ai-rag-model.streamlit.app" target="_blank"
+                    class="btn btn-small btn-primary magnetic-target">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <path
+                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z">
+                      </path>
+                    </svg> WEBSITE
+                  </a>
+                  <button class="btn btn-small btn-outline btn-expand-proj magnetic-target"
+                    data-target="details-p1">SPECS</button>
+                </div>
+              </div>
+              <div class="project-visual overflow-hidden">
+                <!-- Abstract visual representing RAG -->
+                <div class="rag-visual-canvas">
+                  <div class="rag-node node-gemini">Gemini LLM</div>
+                  <div class="rag-node node-vector">FAISS Vector Db</div>
+                  <div class="rag-node node-pdf">PDF Document</div>
+                  <div class="rag-arrow arrow1"></div>
+                  <div class="rag-arrow arrow2"></div>
+                  <div class="rag-particles"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Expanded Details (accordion style) -->
+            <div class="project-expand-details" id="details-p1">
+              <div class="expand-grid">
+                <div>
+                  <h4>Key Features</h4>
+                  <ul>
+                    <li>Dynamic multi-PDF processing & custom text chunking pipelines.</li>
+                    <li>Semantic document parsing converting structured text into dense vector embeddings.</li>
+                    <li>FAISS indexing enabling instantaneous vector similarity matching.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Architecture Spec</h4>
+                  <ul>
+                    <li>Google Gemini LLM context integration with prompt tuning.</li>
+                    <li>Citation indexing to track sources of answering materials.</li>
+                    <li>Interactive responsive Streamlit dashboard panel.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 02 -->
+          <div class="project-stack-card glass-container" id="p2">
+            <div class="project-card-layout">
+              <div class="project-info">
+                <span class="project-index">02</span>
+                <span class="project-cat">COMPUTER VISION / API</span>
+                <h3 class="project-name">CAMPUSFLOW</h3>
+                <span class="project-subname">AI Crowd & Queue Management System</span>
+                <p class="project-desc">
+                  A computer vision system designed to analyze campus crowds and queues in real-time, optimizing
+                  resource allocation.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">Roboflow API</span>
+                  <span class="tag">OpenCV</span>
+                  <span class="tag">REST API</span>
+                </div>
+                <div class="project-ctas">
+                  <a href="https://github.com/divyadoredla/AI-CampusFlow" target="_blank"
+                    class="btn btn-small btn-primary magnetic-target">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                      </path>
+                      <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg> GITHUB
+                  </a>
+                  <button class="btn btn-small btn-outline btn-expand-proj magnetic-target"
+                    data-target="details-p2">DETAILED SPECS</button>
+                </div>
+              </div>
+              <div class="project-visual">
+                <div class="cv-visual-canvas">
+                  <div class="video-mockup">
+                    <div class="bounding-box b1"><span class="label">P: 0.94</span></div>
+                    <div class="bounding-box b2"><span class="label">P: 0.89</span></div>
+                    <div class="heatmap-overlay"></div>
+                    <div class="radar-line"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-expand-details" id="details-p2">
+              <div class="expand-grid">
+                <div>
+                  <h4>Key Features</h4>
+                  <ul>
+                    <li>Real-time automated crowd counting and high-density classification.</li>
+                    <li>Wait-time estimation module tracking queue length in libraries and food hubs.</li>
+                    <li>Library seat availability scoring using localized camera analysis.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Integration Spec</h4>
+                  <ul>
+                    <li>Robust REST APIs for low latency communication with frontend services.</li>
+                    <li>Comprehensive network footprint optimization for edge devices.</li>
+                    <li>Clean structured error logging and automatic camera recovery.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 03 -->
+          <div class="project-stack-card glass-container" id="p3">
+            <div class="project-card-layout">
+              <div class="project-info text-left">
+                <div class="project-card-header-flex">
+                  <div>
+                    <span class="project-index">03</span>
+                    <span class="project-cat">DEEP LEARNING / CV</span>
+                  </div>
+                  <div class="project-pub-badge">PUBLICATION — ICEC2NT 2026</div>
+                </div>
+
+                <h3 class="project-name">INTELLIGENT TRAFFIC MONITORING</h3>
+                <span class="project-subname">Vehicle Monitoring & Violation Detection Using YOLOv11</span>
+
+                <div class="traffic-metrics-ribbon">
+                  <div class="ribbon-item">
+                    <span class="val">92%</span>
+                    <span class="lbl font-small">Target Accuracy</span>
+                  </div>
+                  <div class="ribbon-item">
+                    <span class="val">YOLOv11</span>
+                    <span class="lbl font-small">Architecture</span>
+                  </div>
+                  <div class="ribbon-item">
+                    <span class="val">SHA-256</span>
+                    <span class="lbl font-small">Secure DB</span>
+                  </div>
+                </div>
+
+                <p class="project-desc">
+                  An advanced traffic surveillance and violation enforcement system leveraging YOLOv11 object tracking
+                  and low-light frame enhancement.
+                </p>
+
+                <div class="project-tags">
+                  <span class="tag">YOLOv11</span>
+                  <span class="tag">Computer Vision</span>
+                  <span class="tag">Velocity Estimation</span>
+                  <span class="tag">SHA-256 Auth</span>
+                  <span class="tag">Image Enhancement</span>
+                </div>
+
+                <div class="project-ctas">
+                  <a href="https://github.com/divyadoredla/-AI-Vehicle-Monitoring-App" target="_blank"
+                    class="btn btn-small btn-primary magnetic-target">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                      </path>
+                    </svg> WEBSITE / REPO
+                  </a>
+                  <button class="btn btn-small btn-outline btn-expand-proj magnetic-target"
+                    data-target="details-p3">SPECS</button>
+                </div>
+              </div>
+
+              <div class="project-visual">
+                <div class="traffic-visual-canvas">
+                  <div class="grid-backdrop"></div>
+                  <div class="traffic-vector">
+                    <svg width="100%" height="100%" viewBox="0 0 200 150">
+                      <!-- Simulated tracking vector -->
+                      <line x1="20" y1="130" x2="160" y2="40" stroke="#8b5cf6" stroke-width="1.5"
+                        stroke-dasharray="4 4" />
+                      <circle cx="160" cy="40" r="4" fill="#a78bfa" />
+                      <circle cx="160" cy="40" r="10" fill="none" stroke="#a78bfa" stroke-width="0.5" />
+                      <rect x="70" y="70" width="40" height="25" rx="3" fill="none" stroke="#3b82f6"
+                        stroke-width="1.7" />
+                      <text x="73" y="65" fill="#3b82f6" font-size="8" font-family="Kanit">CAR 92%</text>
+                      <text x="120" y="80" fill="#ef4444" font-size="8" font-family="Kanit">SPEED: 82km/h (ALERT)</text>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-expand-details" id="details-p3">
+              <div class="expand-grid">
+                <div>
+                  <h4>Key Features</h4>
+                  <ul>
+                    <li>Real-time vehicle detection & multi-vehicle tracking across zones.</li>
+                    <li>Speed estimation based on pixel translation and homography matrices.</li>
+                    <li>Incident detection (speed violation, illegal turning, lane crossing).</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Security & Core Architecture</h4>
+                  <ul>
+                    <li>Low-light frame preprocessing utilizing HE (Histogram Equalization) modules.</li>
+                    <li>Secure data pipeline hashing vehicle details and timestamps with SHA-256 before transmitting to
+                      backend APIs.</li>
+                    <li>IEEE ICEC2NT 2026 conference presentation and validation standards.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- More projects grid section -->
+        <h3 class="more-projects-title">MORE ARTIFACTS & EXPERIMENTS</h3>
+        <div class="more-projects-grid">
+
+          <a href="https://github.com/divyadoredla/-AI-Vehicle-Monitoring-App" target="_blank"
+            class="more-project-card glass-container magnetic-target">
+            <span class="mp-index">04</span>
+            <h4>AI Vehicle Monitoring System</h4>
+            <p>Extended localized visual tracking module optimized for single-board compute deployment.</p>
+            <div class="mp-tags">
+              <span>Python</span><span>OpenCV</span><span>YOLO</span>
+            </div>
+            <span class="mp-link-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="https://snapclass-face-voice-attendance.streamlit.app/" target="_blank"
+            class="more-project-card glass-container magnetic-target">
+            <span class="mp-index">05</span>
+            <h4>SnapClass</h4>
+            <p>Vision-based class attendance automation system driven by face recognition vectors.</p>
+            <div class="mp-tags">
+              <span>Python</span><span>React</span><span>Flask</span>
+            </div>
+            <span class="mp-link-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="https://github.com/divyadoredla" target="_blank"
+            class="more-project-card glass-container magnetic-target">
+            <span class="mp-index">06</span>
+            <h4>Process Automation Dashboard</h4>
+            <p>System metrics monitor coordinating multi-threaded ML pipelining engines.</p>
+            <div class="mp-tags">
+              <span>FastAPI</span><span>Vue</span><span>Redis</span>
+            </div>
+            <span class="mp-link-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+              </svg>
+            </span>
+          </a>
+
+          <div class="more-project-card glass-container">
+            <span class="mp-index">07</span>
+            <h4>Spotify Genre Classification</h4>
+            <p>Machine learning classification comparing XGBoost and Random Forest on audio features.</p>
+            <div class="mp-tags">
+              <span>Scikit-learn</span><span>Pandas</span><span>Python</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <div class="section-badge">05 // TECHNICAL MATRIX</div>
+        <h2 class="section-title text-gradient">SKILLS & SYSTEMS</h2>
+
+        <div class="skills-grid">
+
+          <div class="skills-category-card glass-container">
+            <h3>PROGRAMMING</h3>
+            <div class="skills-list-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skills-category-card glass-container">
+            <h3>AI / ML</h3>
+            <div class="skills-list-tags">
+              <span class="skill-tag">Machine Learning</span>
+              <span class="skill-tag">Deep Learning</span>
+              <span class="skill-tag">Generative AI</span>
+              <span class="skill-tag">RAG Systems</span>
+              <span class="skill-tag">Computer Vision</span>
+              <span class="skill-tag">PyTorch</span>
+              <span class="skill-tag">XGBoost</span>
+              <span class="skill-tag">Scikit-learn</span>
+            </div>
+          </div>
+
+          <div class="skills-category-card glass-container">
+            <h3>WEB & BACKEND</h3>
+            <div class="skills-list-tags">
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">FastAPI</span>
+              <span class="skill-tag">Streamlit</span>
+              <span class="skill-tag">REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skills-category-card glass-container">
+            <h3>DATA & ANALYTICS</h3>
+            <div class="skills-list-tags">
+              <span class="skill-tag">Pandas</span>
+              <span class="skill-tag">NumPy</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">Tableau</span>
+              <span class="skill-tag">Power BI</span>
+            </div>
+          </div>
+
+          <div class="skills-category-card glass-container">
+            <h3>SOFTWARE ENGINEERING</h3>
+            <div class="skills-list-tags">
+              <span class="skill-tag">DSA</span>
+              <span class="skill-tag">OOP</span>
+              <span class="skill-tag">SDLC</span>
+              <span class="skill-tag">Unit Testing</span>
+              <span class="skill-tag">Test Automation</span>
+              <span class="skill-tag">Debugging</span>
+              <span class="skill-tag">System Design</span>
+            </div>
+          </div>
+
+          <div class="skills-category-card glass-container">
+            <h3>DEVOPS & CLOUD</h3>
+            <div class="skills-list-tags">
+              <span class="skill-tag">Git & GitHub</span>
+              <span class="skill-tag">GitHub Actions</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">AWS</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Publication / Research Section -->
+    <section id="publication" class="publication-section">
+      <div class="container container-narrow">
+        <div class="section-badge">06 // RESEARCH</div>
+        <h2 class="section-title text-gradient">PUBLICATIONS</h2>
+
+        <div class="pub-card glass-container">
+          <div class="pub-badge-conference">ICEC2NT 2026</div>
+          <h3 class="pub-title">Intelligent Traffic Monitoring and Violation Detection Using YOLOv11</h3>
+          <p class="pub-authors">Divya Sri Doredla</p>
+          <p class="pub-abstract">
+            This study outlines the architecture of an intelligent traffic surveillance agent relying on a localized
+            YOLOv11 framework. Using velocity translation algorithms and SHA-256 backend database security, the platform
+            detects speeding and lane violation. Integrated histogram image enhancers optimize frames processed during
+            low-light conditions, yielding a target accuracy of 92%.
+          </p>
+
+          <div class="pub-highlights">
+            <div class="pub-highlight-item">
+              <span class="item-val">92%</span>
+              <span class="item-lbl">Validation Accuracy</span>
+            </div>
+            <div class="pub-highlight-item">
+              <span class="item-val">YOLOv11</span>
+              <span class="item-lbl">Backbone Network</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section">
+      <div class="container">
+        <div class="section-badge">07 // MILESTONES</div>
+        <h2 class="section-title text-gradient">ACHIEVEMENTS</h2>
+
+        <div class="achievements-grid">
+
+          <!-- Hackathon achievement -->
+          <div class="achievement-card hackathon-card glass-container">
+            <span class="ach-badge">HACKATHON</span>
+            <div class="ach-main">
+              <span class="ach-pos">2ND PLACE</span>
+              <h3>Technova 2K26</h3>
+              <p>24-Hour National Level Hackathon</p>
+            </div>
+          </div>
+
+          <!-- LeetCode achievement -->
+          <div class="achievement-card leetcode-card glass-container">
+            <span class="ach-badge">CODING PRACTICE</span>
+            <div class="ach-main">
+              <span class="ach-pos">200+</span>
+              <h3>LeetCode Solved</h3>
+              <p>Strong foundations in data structures and algorithmic efficiency</p>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="more-projects-title">CERTIFICATIONS</h3>
+        <div class="certifications-grid">
+          <div class="cert-card glass-container">
+            <h4>Google Cloud Gen AI Academy</h4>
+            <span class="cert-provider">Google Cloud</span>
+          </div>
+          <div class="cert-card glass-container">
+            <h4>NPTEL — Python</h4>
+            <span class="cert-provider">IIT Madras / SWAYAM</span>
+          </div>
+          <div class="cert-card glass-container">
+            <h4>NPTEL — Java</h4>
+            <span class="cert-provider">IIT Kharagpur / SWAYAM</span>
+          </div>
+          <div class="cert-card glass-container">
+            <h4>EY MERN Stack Internship</h4>
+            <span class="cert-provider">Ernst & Young</span>
+          </div>
+          <div class="cert-card glass-container">
+            <h4>Coding Ninjas — Java OOPs</h4>
+            <span class="cert-provider">Coding Ninjas</span>
+          </div>
+          <div class="cert-card glass-container">
+            <h4>Apna College — DSA & AI/ML</h4>
+            <span class="cert-provider">Apna College</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+      <div class="container container-narrow">
+        <div class="section-badge">08 // ACADEMIC FOUNDATION</div>
+        <h2 class="section-title text-gradient">EDUCATION</h2>
+
+        <div class="education-card glass-container">
+          <div class="edu-header">
+            <h3>NARASARAOPET ENGINEERING COLLEGE</h3>
+            <span class="edu-date">2023 — 2027</span>
+          </div>
+          <p class="edu-degree">B.Tech in Computer Science (Artificial Intelligence)</p>
+          <div class="edu-footer">
+            <span class="edu-cgpa">CGPA // 8.7</span>
+            <span class="edu-loc">Narasaraopet, Andhra Pradesh, India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container container-narrow text-center">
+        <div class="section-badge">09 // ENTRANCE</div>
+        <h2 class="contact-heading">LET'S BUILD SOMETHING INTELLIGENT.</h2>
+        <p class="contact-subtitle">
+          Have an idea, opportunity, project, or collaboration in AI and software? Let's connect.
+        </p>
+
+        <!-- Large actionable Email link -->
+        <a href="mailto:divyadoredla24@gmail.com" class="contact-email text-gradient magnetic-target">
+          divyadoredla24@gmail.com
+        </a>
+
+        <div class="contact-links-grid">
+          <a href="mailto:divyadoredla24@gmail.com" class="btn btn-contact magnetic-target">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            EMAIL ME
+          </a>
+          <a href="https://www.linkedin.com/in/divya-sri-doredla24/" target="_blank"
+            class="btn btn-contact magnetic-target">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            LINKEDIN
+          </a>
+          <a href="https://github.com/divyadoredla" target="_blank" class="btn btn-contact magnetic-target">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+              </path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+            GITHUB
+          </a>
+          <a href="https://leetcode.com/u/divyadoredla/" target="_blank" class="btn btn-contact magnetic-target">
+            <!-- SVG representation of LeetCode, or custom grid icon -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+            LEETCODE
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="copyright">© 2026 Divya Sri Doredla</p>
+      <p class="footer-tagline">AI Engineer • Full-Stack Developer</p>
+      <div class="footer-links">
+        <a href="https://github.com/divyasridoredla" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/divya-sri-doredla24/" target="_blank">LinkedIn</a>
+        <a href="https://leetcode.com/u/divyadoredla/" target="_blank">LeetCode</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+  <script src="./js/three-scene.js"></script>
+  <script src="./js/animations.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+
+</html>
